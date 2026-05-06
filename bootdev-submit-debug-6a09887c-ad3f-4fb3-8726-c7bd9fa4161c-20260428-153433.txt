@@ -1,0 +1,12 @@
+bootdev submit debug
+Timestamp: 2026-04-28T15:34:33-04:00
+Lesson UUID: 6a09887c-ad3f-4fb3-8726-c7bd9fa4161c
+Endpoint: /v1/lessons/6a09887c-ad3f-4fb3-8726-c7bd9fa4161c/
+
+=== Request JSON ===
+{"CLIResults":[{"CLICommandResult":{"ExitCode":0,"Stdout":"false","Variables":{}},"HTTPRequestResult":null},{"CLICommandResult":{"ExitCode":0,"Stdout":"true","Variables":{}},"HTTPRequestResult":null}]}
+
+=== Response ===
+Status Code: 200
+{"UserUUID":"f04fc9ec-a09c-4d32-9a49-74c26921e4f3","EventUUID":"fb97a3d5-3834-4cc3-a9db-155204cd8d92","SubmissionType":"lesson","LessonUUID":"6a09887c-ad3f-4fb3-8726-c7bd9fa4161c","CourseUUID":"b9d8cc18-455b-4531-b9ca-e134c7dba3df","ResultSlug":"failure","ResultMessage":"expected stdout to contain true","ResultInterviewChatResponse":null,"StructuredErrCLI":{"Error":"expected stdout to contain true","FailedStepIndex":0,"FailedTestIndex":1},"XPReward":null,"XPBreakdown":null}
+
